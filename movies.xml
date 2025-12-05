@@ -1,0 +1,18 @@
+﻿bin/Debug/movies.xml
+<ArrayOfMovie>
+	<Movie>
+		<Title>Inception</Title>
+		<Genre>Sci-Fi</Genre>
+		<Year>2010</Year>
+		<Rating>8.8</Rating>
+		<IsFavorite>false</IsFavorite>
+	</Movie>
+
+	<Movie>
+		<Title>Interstellar</Title>
+		<Genre>Sci-Fi</Genre>
+		<Year>2014</Year>
+		<Rating>8.6</Rating>
+		<IsFavorite>true</IsFavorite>
+	</Movie>
+</ArrayOfMovie>
